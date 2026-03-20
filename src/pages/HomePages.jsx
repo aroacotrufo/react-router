@@ -1,4 +1,4 @@
-import AppHeader from "../components/AppHeader";
+import AppHeader from "../components/AppHeader"
 import AppFooter from "../components/AppFooter"
 
 export default function HomePages() {
@@ -7,7 +7,7 @@ export default function HomePages() {
 
 
             <main>
-                
+                <h1>Welcome</h1>
             </main>
 
         </>

@@ -1,9 +1,9 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import Home from "./pages/Home"
+import HomePages from "./pages/HomePages"
 import Products from "./pages/Products"
-import Contacts from "./pages/Contacts"
-
+import ChiSiamo from "./pages/ChiSiamo"
+import AppHeader from "./components/AppHeader"
 
 function App() {
 
@@ -12,10 +12,10 @@ function App() {
     <>
       <BrowserRouter>
         <Routes>
-          <Route element={<DefaultLayout />} >
-          <Route path="/" element={<HomePages />} />
-          <Route path="/products" element={<Products />} />
-          <Route path="/contacts" element={<ChiSiamo />} />
+          <Route element={<AppHeader />} >
+            <Route path="/" element={<HomePages />} />
+            <Route path="/products" element={<Products />} />
+            <Route path="/chisiamo" element={<ChiSiamo />} />
           </Route>
         </Routes>
       </BrowserRouter>
