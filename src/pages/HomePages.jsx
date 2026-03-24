@@ -1,15 +1,20 @@
-import AppHeader from "../components/AppHeader"
-import AppFooter from "../components/AppFooter"
+import { NavLink } from "react-router-dom"
 
-export default function HomePages() {
+
+function HomePages() {
     return (
         <>
 
+            <div className="col d-flex gap-1">
+                <button className="btn"><NavLink to="/"><span className="fw-bold">Home</span></NavLink></button>
+                <button className="btn"><NavLink to="/ChiSiamo"><span className="fw-bold">Chi siamo</span></NavLink></button>
+                <button className="btn"><NavLink to='/Products'><span className="fw-bold">Prodotti</span></NavLink></button>
+            </div>
 
-            <main>
-                <h1>Welcome</h1>
-            </main>
+            <h1>Welcome</h1>
+
 
         </>
     )
 }
+export default HomePages
